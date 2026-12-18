@@ -18,19 +18,10 @@ To swap the photo or resume, drop the file into [`public/assets/`](public/assets
 the resume links read `resume.pdf`).
 
 ## Theme
-
+```
   .=%%=.
 ,|`=%%='|
 ||      |
 `|      |
   `-__-'
-
-## Deployment to GitHub Pages
-
-This repo is a user/organization page (`angelsanddevslol.github.io`), served
-from the domain root, so no `basePath` is needed. Deployment is automated via
-[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): every push to
-`main` builds the static export and publishes it to Pages.
-
-One-time setup: in the repo **Settings → Pages → Build and deployment**, set the
-**Source** to **GitHub Actions**. After that, pushes deploy automatically.
+```
